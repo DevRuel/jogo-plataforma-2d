@@ -30,7 +30,7 @@
 
 Você controla um astronauta que precisa atravessar **3 fases** cheias de perigos. É preciso pular buracos, desviar de obstáculos e inimigos, subir escadas, coletar moedas 🪙 e corações ❤️ e chegar até a chave 🔑 que abre o caminho para a próxima fase.
 
-👨‍💻 **Autor:** Henrique Ruel de Souza · **RA:** 60332
+👨‍💻 **Autor:** Henrique Ruel de Souza ·
 
 ---
 
