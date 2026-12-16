@@ -19,9 +19,9 @@
 </p>
 
 <p align="center">
-  <img src="Screenshots/fase1.png" width="32%" alt="Fase 1">
-  <img src="Screenshots/fase2.png" width="32%" alt="Fase 2">
-  <img src="Screenshots/fase3.png" width="32%" alt="Fase 3">
+  <img src="fase1.png" width="32%" alt="Fase 1">
+  <img src="fase2.png" width="32%" alt="Fase 2">
+  <img src="fase3.png" width="32%" alt="Fase 3">
 </p>
 
 ---
@@ -85,9 +85,9 @@ Você controla um astronauta que precisa atravessar **3 fases** cheias de perigo
 
 <table align="center">
   <tr>
-    <td align="center" width="33%"><img src="Screenshots/fase1.png" alt="Fase 1"><br><b>🌱 Fase 1</b><br>Primeiros passos</td>
-    <td align="center" width="33%"><img src="Screenshots/fase2.png" alt="Fase 2"><br><b>🔥 Fase 2</b><br>Escada e coração</td>
-    <td align="center" width="33%"><img src="Screenshots/fase3.png" alt="Fase 3"><br><b>💀 Fase 3</b><br>Cogumelos e a chave</td>
+    <td align="center" width="33%"><img src="fase1.png" alt="Fase 1"><br><b>🌱 Fase 1</b><br>Primeiros passos</td>
+    <td align="center" width="33%"><img src="fase2.png" alt="Fase 2"><br><b>🔥 Fase 2</b><br>Escada e coração</td>
+    <td align="center" width="33%"><img src="fase3.png" alt="Fase 3"><br><b>💀 Fase 3</b><br>Cogumelos e a chave</td>
   </tr>
 </table>
 
