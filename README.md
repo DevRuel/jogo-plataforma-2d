@@ -110,7 +110,7 @@ Você controla um astronauta que precisa atravessar **3 fases** cheias de perigo
 1. Instale a **Unity 6000.7.0f1** pelo Unity Hub.
 2. Clone este repositório:
    ```bash
-   git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
+   git clone https://github.com/DevRuel/jogo-plataforma-2d.git
    ```
 3. No Unity Hub, clique em **Adicionar** > **Adicionar projeto do disco** e escolha a pasta clonada.
 4. Abra a cena `Assets/Scenes/Fase1` e aperte **Play** ▶️.
